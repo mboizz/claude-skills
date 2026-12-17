@@ -23,3 +23,7 @@ export SCRAPECREATORS_API_KEY="kunci_anda"
 python3 cari-joran-reel-tiktok/scripts/tiktok_search.py keyword "review reel shimano sedona" --region ID
 ```
 Tanpa API key, skill tetap jalan memakai WebSearch / Firecrawl (angka engagement bisa tidak lengkap).
+
+## Lisensi
+
+Berlisensi [MIT](LICENSE): bebas dipakai, diubah, dan dibagikan, termasuk untuk keperluan komersial, asalkan pemberitahuan hak cipta dan lisensi tetap disertakan.
