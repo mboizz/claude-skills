@@ -24,6 +24,10 @@ python3 cari-joran-reel-tiktok/scripts/tiktok_search.py keyword "review reel shi
 ```
 Tanpa API key, skill tetap jalan memakai WebSearch / Firecrawl (angka engagement bisa tidak lengkap).
 
+## Kontribusi
+
+Lihat [CONTRIBUTING.md](CONTRIBUTING.md), [Kode Etik](CODE_OF_CONDUCT.md), dan [Kebijakan keamanan](SECURITY.md).
+
 ## Lisensi
 
 Berlisensi [MIT](LICENSE): bebas dipakai, diubah, dan dibagikan, termasuk untuk keperluan komersial, asalkan pemberitahuan hak cipta dan lisensi tetap disertakan.
